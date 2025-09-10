@@ -1,0 +1,143 @@
+/* Umumiy */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f9;
+  color: #333;
+}
+h1, h2 {
+  text-align: center;
+  color: #222;
+}
+section {
+  padding: 50px 20px;
+}
+.btn {
+  display: inline-block;
+  background: #007bff;
+  color: #fff;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+.btn:hover {
+  background: #0056b3;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 15px 30px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #007bff;
+}
+.logo span {
+  color: #ff6600;
+}
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+nav a:hover {
+  color: #007bff;
+}
+
+/* BANNER */
+.banner {
+  background: url('https://source.unsplash.com/1200x500/?window,architecture') no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.banner h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+.banner p {
+  font-size: 18px;
+}
+
+/* CALCULATOR */
+.calculator {
+  max-width: 400px;
+  margin: auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.calculator label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+.calculator input, .calculator select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.calculator button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.calculator button:hover {
+  background: #0056b3;
+}
+.result {
+  margin-top: 15px;
+  background: #f0f9f0;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  color: #2d662d;
+  font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+  background: #fff;
+  border-radius: 12px;
+  max-width: 800px;
+  margin: auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  padding: 30px;
+  text-align: center;
+}
+
+/* CONTACT */
+.contact {
+  text-align: center;
+  background: #fdfdfd;
+  border-top: 2px solid #eee;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  background: #333;
+  color: #fff;
+  padding: 15px;
+}
